@@ -118,7 +118,7 @@ export default function ProfilePage() {
           style={{ background:'var(--bg-card)', border:'1px solid var(--border)' }}>
           <div className="relative mb-4">
             {user.avatar ? (
-              <img src={user.avatar} alt={user.name||''} className="w-24 h-24 rounded-full object-cover ring-4" style={{ ringColor:'var(--border)' }}/>
+              <img src={user.avatar} alt={user.name||''} className="w-24 h-24 rounded-full object-cover ring-4 ring-[var(--border)]"/>
             ) : (
               <div className="w-24 h-24 rounded-full flex items-center justify-center text-3xl font-bold text-white"
                 style={{ background:'linear-gradient(135deg,#e63030,#1456b0)' }}>
